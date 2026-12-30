@@ -1,0 +1,61 @@
+{
+ "documents": 5183,
+ "passages": 12647,
+ "train_pairs": 919,
+ "dev_pairs": 339,
+ "train": {
+  "weak on both": 148,
+  "returned": 664,
+  "meaning score": 78,
+  "cut-off": 14,
+  "word score": 11,
+  "split": 4
+ },
+ "planted": {
+  "not indexed": {
+   "tried": 100,
+   "lost": 100,
+   "right": 100,
+   "named": 100,
+   "from_ranks": 100
+  },
+  "filter": {
+   "tried": 100,
+   "lost": 100,
+   "right": 100,
+   "named": 100,
+   "from_ranks": 0
+  },
+  "passages missing": {
+   "tried": 313,
+   "lost": 100,
+   "right": 100,
+   "named": 100,
+   "from_ranks": 79
+  },
+  "words damaged": {
+   "tried": 152,
+   "lost": 100,
+   "right": 96,
+   "named": 100,
+   "from_ranks": 45
+  },
+  "vector stale": {
+   "tried": 100,
+   "lost": 100,
+   "right": 100,
+   "named": 100,
+   "from_ranks": 100
+  }
+ },
+ "advice": {
+  "pointed_to": "meaning score",
+  "before": 0.6814159292035398,
+  "after": 0.7404129793510325,
+  "range": [
+   0.02064896755162242,
+   0.09734513274336283
+  ],
+  "meaning_alone": 0.5811209439528023
+ }
+}
